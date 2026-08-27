@@ -10,7 +10,7 @@ sf_use_s2(FALSE)
 # -------------------------------------------------------------------
 # 1. LOAD SHAPEFILE
 # -------------------------------------------------------------------
-stat_areas <- readRDS("data/garfo_stat_areas.rds")
+stat_areas <- readRDS('data/garfo_stat_areas.rds')
 
 # -------------------------------------------------------------------
 # 2. COORDINATE CONVERSION HELPER FUNCTIONS (FIXED FOR LENGTH-ZERO)
@@ -216,3 +216,8 @@ server <- function(input, output, session) {
 
 # Run the app
 shinyApp(ui = ui, server = server)
+
+
+
+
+
