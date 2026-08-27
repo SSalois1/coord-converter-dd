@@ -5,9 +5,13 @@
 An interactive, serverless web application designed to convert 
 geographic coordinates into Decimal Degrees and determine the
 corresponding **[NOAA GARFO Groundfish Statistical Area](https://www.fisheries.noaa.gov/resource/map/greater-atlantic-region-statistical-areas)**.
-### Repository contents
-The purpose of this repository is to store scripts, visualization tools and 
-project management boards for the SPAM team. 
+
+### Credits & Acknowledgments
+- **Katie Viducic (katherine.viducic@noaa.gov)**: Developed the scripts that include 
+coordinate transformation functions and interactive map.
+- **NOAA Greater Atlantic Regional Fisheries Office (GARFO)**: Provided the GIS
+data used to deptic the boundaries of the Fisheries Statistical Areas in the 
+Northeast Region.
 
 --- 
 
