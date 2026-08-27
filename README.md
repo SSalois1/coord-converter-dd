@@ -17,7 +17,7 @@ Northeast Region.
 
 ## The App
 
-**🔗 [Click Here to Open Coordinate Converter Tool](https://github.com/SSalois1/coord-converter-dd)** 
+**🔗 [Click Here to Open Coordinate Converter Tool](https://github.com/SSalois1/coord-converter-dd/)** 
 
 ---  
   
